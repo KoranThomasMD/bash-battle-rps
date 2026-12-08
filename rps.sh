@@ -22,4 +22,25 @@ echo ""
 # Get the player's choice
 read -p "Your choice: " player
 
-echo "You entered: $player"
+# Check the player's choice
+case "$player" in
+    1)
+        player="Rock"
+        ;;
+    2)
+        player="Paper"
+        ;;
+    3)
+        player="Scissors"
+        ;;
+    q|Q)
+        echo "Thanks for playing!"
+        exit 0
+        ;;
+    *)
+        echo "Invalid choice. Please try again."
+        exit 0
+        ;;
+esac
+
+echo "You chose: $player"
