@@ -44,3 +44,20 @@ case "$player" in
 esac
 
 echo "You chose: $player"
+# Generate a random number from 1 to 3
+computer_number=$((RANDOM % 3 + 1))
+
+# Assign the computer's choice
+case "$computer_number" in
+    1)
+        computer="Rock"
+        ;;
+    2)
+        computer="Paper"
+        ;;
+    3)
+        computer="Scissors"
+        ;;
+esac
+
+echo "Computer chose: $computer"
