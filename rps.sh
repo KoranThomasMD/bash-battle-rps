@@ -5,12 +5,16 @@
 # Starting scores
 player_score=0
 computer_score=0
+# Get the current date
+game_date=$(date "+%B %d, %Y")
+
 # Welcome the player
 echo "================================"
 echo "          BASH BATTLE!"
 echo "================================"
 echo "Welcome to Rock, Paper, Scissors!"
 echo "Can you beat the computer?"
+echo "Game date: $game_date"
 echo ""
 # Keep playing until the player quits
 while true; do
