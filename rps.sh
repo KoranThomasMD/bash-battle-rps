@@ -61,3 +61,25 @@ case "$computer_number" in
 esac
 
 echo "Computer chose: $computer"
+# Determine who wins the round
+echo ""
+
+if [ "$player" = "$computer" ]; then
+    echo "It's a tie! Great minds think alike."
+
+elif [ "$player" = "Rock" ] && [ "$computer" = "Scissors" ]; then
+    echo "Rock crushes Scissors!"
+    echo "You win!"
+
+elif [ "$player" = "Paper" ] && [ "$computer" = "Rock" ]; then
+    echo "Paper covers Rock!"
+    echo "You win!"
+
+elif [ "$player" = "Scissors" ] && [ "$computer" = "Paper" ]; then
+    echo "Scissors cuts Paper!"
+    echo "You win!"
+
+else
+    echo "The computer wins!"
+    echo "Better luck next time!"
+fi
